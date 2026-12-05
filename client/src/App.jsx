@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/api/users";
+const API = "https://mern-crud-integration-swart.vercel.app/api/users";
 
 function App() {
   const [users, setUsers] = useState([]);
